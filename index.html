@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Михаил Самгин — продвижение бренда</title>
+  <meta name="description" content="Продвижение бренда: стратегия, визуальная айдентика, контент и запуск рекламных кампаний. Современный сайт‑визитка 2025." />
+  <meta name="color-scheme" content="light dark" />
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+<body>
+  <!-- Декоративные блоки -->
+  <div class="bg" aria-hidden="true">
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+  </div>
+
+  <!-- Шапка -->
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Михаил Самгин</span>
+      </div>
+      <button class="btn menu-toggle" aria-controls="nav" aria-expanded="false">Меню ▾</button>
+      <nav id="nav" aria-label="Главная навигация">
+        <a href="#hero" class="active">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#testi">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero">
+    <div class="container hero-wrap">
+      <div class="hero_txt">
+        <div class="pill reveal">Продвижение брендов • 2025</div>
+        <h1 class="reveal" style="transition-delay:.06s">Помогаю брендам расти быстрее</h1>
+        <p class="reveal" style="transition-delay:.12s">Я строю узнаваемость, повышаю конверсию и LTV. От позиционирования до кросс‑канальных кампаний: соцсети, перфоманс‑реклама, инфлюенсеры и e‑mail.</p>
+        <div class="hero-cta reveal" style="transition-delay:.18s">
+          <a href="#contact" class="btn btn--primary">Запросить консультацию</a>
+          <a href="#services" class="btn">Смотреть услуги</a>
+        </div>
+      </div>
+      <div class="hero-visual reveal" style="transition-delay:.24s">
+        <canvas id="orbits" aria-hidden="true"></canvas>
+        <div class="statbar">
+          <div class="stat">+142% рост узнаваемости</div>
+          <div class="stat">CPA ↓ 37%</div>
+          <div class="stat">20+ брендов</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Лента брендов -->
+  <div class="brands">
+    <div class="container">
+      <div class="marquee" aria-label="Компании, с которыми я работал">
+        <div class="tape">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 11l7-7 7 7-7 7-7-7z"/></svg>TechCube</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/></svg>NovaLabs</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 7h16M4 12h12M4 17h8"/></svg>UrbanWear</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3l9 6-9 6-9-6 9-6z"/></svg>FinPeak</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="4" y="4" width="16" height="16" rx="4"/></svg>Calmly</span>
+          <!-- дублируем для бесконечной прокрутки -->
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 11l7-7 7 7-7 7-7-7z"/></svg>TechCube</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="12" r="9"/></svg>NovaLabs</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M4 7h16M4 12h12M4 17h8"/></svg>UrbanWear</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 3l9 6-9 6-9-6 9-6z"/></svg>FinPeak</span>
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="4" y="4" width="16" height="16" rx="4"/></svg>Calmly</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>Обо мне</h2>
+        <p>12 лет в брендинге и перфоманс‑маркетинге. Делаю стратегии, которые работают в цифрах, и визуал, который запоминают.</p>
+      </div>
+      <div class="cols">
+        <div class="card reveal">
+          <h3>Подход</h3>
+          <div class="list">
+            <div>• Исследование аудитории и позиционирование</div>
+            <div>• Единая система визуальной коммуникации</div>
+            <div>• Гипотезы → тесты → масштабирование</div>
+            <div>• Честная аналитика: CAC, LTV, payback</div>
+          </div>
+        </div>
+        <div class="card reveal" style="transition-delay:.1s">
+          <h3>Инструменты</h3>
+          <div class="list">
+            <div>• SMM, контент‑продакшн, инфлюенс‑маркетинг</div>
+            <div>• Реклама: Meta*, TikTok, YouTube, Google</div>
+            <div>• E‑mail, CRM, рефералки, партнёрки</div>
+            <div>• Figma, GA4, Looker, Ads, Notion</div>
+          </div>
+          <p class="note">*Признанная в РФ организация Meta может иметь ограничения.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Услуги -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-head">
+        <h2>Услуги</h2>
+        <p>Гибкие пакеты под задачи бизнеса. Можно выбрать единоразовый проект или формат на ретейнере.</p>
+      </div>
+      <div class="grid">
+        <div class="card service reveal">
+          <img src="images/tovar_1.jpg" alt="">
+          <h3>Рекламные и именные визитки</h3>
+          <p>Тираж от 100 штук</p>
+        </div>
+        <div class="card service reveal" style="transition-delay:.05s">
+          <img src="images/tovar_2.jpg" alt="">
+          <h3>Рекламные флаеры</h3>
+          <p>Тираж от 1000 штук</p>
+        </div>
+        <div class="card service reveal" style="transition-delay:.1s">
+          <img src="images/tovar_3.jpg" alt="">
+          <h3>NFC визитка для бизнеса</h3>
+          <p>NFC-карта и онлайн-профиль — всё для вашего бизнеса</p>
+        </div>
+        <div class="card service reveal" style="transition-delay:.15s">
+          <img src="images/tovar_4.jpg" alt="">
+          <h3>Наружная реклама</h3>
+          <p>От таблички до объёмных букв</p>
+        </div>
+        <div class="card service reveal" style="transition-delay:.2s">
+          <img src="images/tovar_5.jpg" alt="">
+          <h3>Продвижение вашего бизнеса</h3>
+          <p>BTL компания для продвижения Вашего бизнеса</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Кейсы -->
+  <section class="cases" id="cases">
+    <div class="container">
+      <div class="section-head">
+        <h2>Кейсы</h2>
+        <p>Коротко о результатах. Запрошу доступ к данным и пришлю детальную презентацию под NDA.</p>
+      </div>
+      <div class="grid">
+        <div class="card case reveal">
+          <div>
+            <div class="mock">
+              <div class="bar"><span class="dot"></span></div>
+              <div class="body"></div>
+            </div>
+          </div>
+          <div>
+            <h3>UrbanWear — одежда</h3>
+            <p class="note">Рынок СНГ • 6 месяцев</p>
+            <div class="kpi">
+              <span class="chip">ROAS 4.2×</span>
+              <span class="chip">CPA ↓ 37%</span>
+              <span class="chip">+2.1× конверсия</span>
+            </div>
+          </div>
+        </div>
+        <div class="card case reveal" style="transition-delay:.08s">
+          <div>
+            <div class="mock">
+              <div class="bar"><span class="dot"></span></div>
+              <div class="body"></div>
+            </div>
+          </div>
+          <div>
+            <h3>Calmly — wellness‑приложение</h3>
+            <p class="note">Глобально • 4 месяца</p>
+            <div class="kpi">
+              <span class="chip">CPI ↓ 29%</span>
+              <span class="chip">LTV ↑ 54%</span>
+              <span class="chip">NPS 63</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Отзывы -->
+  <section class="testi" id="testi">
+    <div class="container">
+      <div class="section-head">
+        <h2>Отзывы</h2>
+        <p>Выдержки с публичных страниц и писем клиентов.</p>
+      </div>
+      <div class="grid">
+        <div class="card quote reveal">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar" aria-hidden="true"></div>
+            <div>
+              <strong>Екатерина</strong>
+              <div class="note">NovaLabs</div>
+            </div>
+          </div>
+          <p>«Алекс построил понятную стратегию и помог нам выйти за пределы привычных каналов. Прирост входящих заявок +68%.»</p>
+        </div>
+        <div class="card quote reveal" style="transition-delay:.06s">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar" aria-hidden="true"></div>
+            <div>
+              <strong>Дмитрий</strong>
+              <div class="note">UrbanWear</div>
+            </div>
+          </div>
+          <p>«Сильный продакшн и аккуратная аналитика. Результаты в отчётах сходятся с цифрами в CRM — редкость.»</p>
+        </div>
+        <div class="card quote reveal" style="transition-delay:.12s">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div class="avatar" aria-hidden="true"></div>
+            <div>
+              <strong>Айгерим</strong>
+              <div class="note">FinPeak</div>
+            </div>
+          </div>
+          <p>«Запустили инфлюенс‑кампанию и получили волну UGC. Контент до сих пор приносит органику.»</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Контакты</h2>
+        <p>Расскажите о задачах — предложу план на 90 дней с KPI и бюджетом.</p>
+      </div>
+      <div class="grid">
+        <div class="card reveal">
+          <form id="contact-form" novalidate>
+            <div class="field">
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" placeholder="Как к вам обращаться" required />
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="phone" placeholder="99 000 00 00" required />
+            </div>
+            <div class="field">
+              <label for="msg">Сообщение</label>
+              <textarea id="msg" name="message" placeholder="Коротко о задаче" required></textarea>
+            </div>
+            <div id="status"></div>
+            <button class="btn btn--primary" type="submit">Отправить</button>
+            <div class="note" id="formNote" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+        <div class="card reveal" style="transition-delay:.08s">
+          <h3>Быстрые контакты</h3>
+          <div class="list">
+            
+            <a href="tel:+998 99 975 18 81" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                <i class="fa fa-phone fa-2x"></i><span>+998 99 975 18 81</span>
+            </a>
+
+            <a href="https://t.me/VezReklama/" target="_blank" rel="noopener noreferrer" aria-label="Telegram">
+                <i class="fab fa-telegram fa-2x"></i><span>@VezReklama</span>
+            </a>
+
+            <a href="https://www.instagram.com/samgin_pr100.uz/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="fab fa-instagram fa-2x"></i><span>@samgin_pr100.uz</span>
+            </a>
+
+            <a href="mailto:you@example.com" aria-label="Email">
+                <i class="fas fa-envelope fa-2x"></i><span>you@example.com</span>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=YOUR+ADDRESS" target="_blank" rel="noopener noreferrer" aria-label="Location">
+                 <i class="fas fa-map-marker-alt fa-2x"></i><span>Ваш адрес или город</span> 
+            </a>
+
+
+
+            <a href="https://wa.me/+998999751881" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                 <i class="fab fa-whatsapp fa-2x"></i><span>+998999751881</span>
+            </a>
+          
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap">
+      <div>© <span id="year"></span> Михаил Самгин</div>
+    </div>
+  </footer>
+
+  <script>
+    // ======= Burger menu =======
+    const toggle = document.querySelector('.menu-toggle');
+    const nav = document.getElementById('nav');
+    toggle?.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    // Закрытие меню по клику на ссылку (моб.)
+    nav?.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+      nav.classList.remove('open');
+      toggle?.setAttribute('aria-expanded','false');
+    }))
+
+    // ======= Scroll‑spy =======
+    const links = [...document.querySelectorAll('nav a')];
+    const sections = links.map(l => document.querySelector(l.getAttribute('href'))).filter(Boolean);
+    const spy = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{
+        const idx = sections.indexOf(e.target);
+        if(e.isIntersecting){
+          links.forEach(l=>l.classList.remove('active'));
+          links[idx]?.classList.add('active');
+        }
+      })
+    },{threshold:.5});
+    sections.forEach(s=>spy.observe(s));
+
+    // ======= Reveal on scroll =======
+    const revObs = new IntersectionObserver((entries)=>{
+      entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('visible'); revObs.unobserve(e.target); } });
+    },{threshold:.15});
+    document.querySelectorAll('.reveal').forEach(el=>revObs.observe(el));
+
+    // ======= Canvas анимация (орбиты) =======
+    const canvas = document.getElementById('orbits');
+    if(canvas){
+      const ctx = canvas.getContext('2d');
+      let w,h,ratio;
+      const DPR = Math.min(window.devicePixelRatio||1,2);
+      const planets = Array.from({length: 70},(_,i)=>({
+        r: 20 + Math.random()*140,
+        angle: Math.random()*Math.PI*2,
+        speed: (0.2 + Math.random()*0.6) * (Math.random()>.5?1:-1),
+        size: 1 + Math.random()*2.2
+      }));
+      function resize(){
+        const rect = canvas.getBoundingClientRect();
+        w = rect.width; h = rect.height; ratio = DPR;
+        canvas.width = w*ratio; canvas.height = h*ratio; ctx.setTransform(ratio,0,0,ratio,0,0);
+      }
+      window.addEventListener('resize', resize, {passive:true});
+      resize();
+      let last=0;
+      function tick(t){
+        const dt = (t - last)/1000; last = t;
+        ctx.clearRect(0,0,w,h);
+        const cx = w/2, cy = h/2;
+        // орбиты
+        ctx.globalAlpha = .35;
+        for(let i=0;i<5;i++){
+          ctx.beginPath();
+          ctx.arc(cx, cy, 60+i*28, 0, Math.PI*2);
+          ctx.strokeStyle = 'rgba(255,255,255,0.12)';
+          ctx.lineWidth = 1; ctx.stroke();
+        }
+        ctx.globalAlpha = 1;
+        // планеты
+        planets.forEach(p=>{
+          p.angle += dt * p.speed * 0.6;
+          const x = cx + Math.cos(p.angle) * (60 + p.r);
+          const y = cy + Math.sin(p.angle) * (60 + p.r);
+          const g = ctx.createRadialGradient(x,y,0,x,y,p.size*6);
+          g.addColorStop(0,'rgba(122,162,255,.9)');
+          g.addColorStop(1,'rgba(122,162,255,0)');
+          ctx.fillStyle = g;
+          ctx.beginPath();
+          ctx.arc(x,y,p.size,0,Math.PI*2);
+          ctx.fill();
+        })
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    }
+
+    // ======= Форма (валидация + имитация отправки) =======
+    document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("contact-form");
+  const status = document.getElementById("status");
+  const nameInput = form.querySelector("input[name='name']");
+  const phoneInput = form.querySelector("input[name='phone']");
+  const messageInput = form.querySelector("textarea[name='message']");
+  const submitButton = form.querySelector("button[type='submit']");
+
+  let submitting = false;
+
+  // Защита от XSS
+  function escapeHtml(unsafe) {
+    if (typeof unsafe !== "string") return unsafe;
+    return unsafe
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#039;");
+  }
+
+  // Проверка телефона (узбекский)
+  function validatePhone(phone) {
+    const digits = phone.replace(/\D/g, "");
+    return /^(998\d{9}|9\d{8})$/.test(digits);
+  }
+
+  // Проверка лимита отправок (5 за 10 минут)
+  function isRateLimited() {
+    const now = Date.now();
+    const windowMs = 10 * 60 * 1000;
+
+    const stored = localStorage.getItem("successfulSubmissions");
+    const submissions = stored ? JSON.parse(stored) : [];
+
+    const recent = submissions.filter((time) => now - time <= windowMs);
+    return recent.length >= 5;
+  }
+
+  function recordSubmission() {
+    const now = Date.now();
+    const stored = localStorage.getItem("successfulSubmissions");
+    const submissions = stored ? JSON.parse(stored) : [];
+
+    submissions.push(now);
+    localStorage.setItem("successfulSubmissions", JSON.stringify(submissions));
+  }
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (submitting) return;
+
+    submitting = true;
+    submitButton.disabled = true;
+    status.textContent = "";
+
+    const rawName = nameInput.value.trim();
+    const rawPhone = phoneInput.value.trim();
+    const rawMessage = messageInput.value.trim();
+
+    let valid = true;
+
+    // Проверка имени (только буквы и пробелы)
+    const nameRegex = /^[A-Za-zА-Яа-яЁё\s]{2,}$/;
+    if (!nameRegex.test(rawName)) {
+      status.textContent =
+        "⚠️ Имя должно содержать только буквы и пробелы (мин. 2 символа)";
+      valid = false;
+    }
+
+    // Проверка телефона
+    if (!validatePhone(rawPhone)) {
+      status.textContent = "⚠️ Телефон в формате: 9xxxxxxxx или 998xxxxxxxxx";
+      valid = false;
+    }
+
+    if (!valid) {
+      submitting = false;
+      submitButton.disabled = false;
+      return;
+    }
+
+    // Проверка лимита
+    if (isRateLimited()) {
+      status.textContent = "⛔ Лимит: не более 5 заявок за 10 минут.";
+      submitting = false;
+      submitButton.disabled = false;
+      return;
+    }
+
+    const formData = new FormData();
+    formData.append("name", escapeHtml(rawName));
+    formData.append("phone", escapeHtml(rawPhone));
+    formData.append("message", escapeHtml(rawMessage));
+
+    status.textContent = "⏳ Отправка...";
+
+    try {
+      const res = await fetch(
+        "https://script.google.com/macros/s/AKfycbwlxGw1VxXE02iNO7Je8oCUgUA64cIVpLXx1PYMQzqSRKzLrilVmEn8tjVEfp0qFqHQYg/exec",
+        {
+          method: "POST",
+          body: new URLSearchParams(formData),
+        }
+      );
+
+      const text = await res.text();
+
+      if (text === "OK") {
+        status.textContent = "✅ Успешно отправлено!";
+        recordSubmission();
+        form.reset();
+      } else {
+        status.textContent = "⚠️ Ошибка сервера.";
+      }
+    } catch (err) {
+      console.error("Ошибка:", err);
+      status.textContent = "❌ Ошибка при отправке.";
+    } finally {
+      submitting = false;
+      submitButton.disabled = false;
+    }
+  });
+});
+
+
+
+
+    // Год в футере
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Учитываем prefers-reduced-motion
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      document.querySelectorAll('.tape').forEach(t=>t.style.animation='none');
+    }
+
+  </script>
+</body>
+</html>
